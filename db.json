@@ -1,0 +1,80 @@
+[{
+  "id": 1,
+  "first_name": "Saundra",
+  "last_name": "Quest",
+  "email": "squest0@gravatar.com",
+  "gender": "Male",
+  "ip_address": "23.42.248.190"
+},
+{
+  "id": 2,
+  "first_name": "Sari",
+  "last_name": "Ordidge",
+  "email": "sordidge1@delicious.com",
+  "gender": "Female",
+  "ip_address": "171.132.113.234"
+},
+{
+  "id": 3,
+  "first_name": "Hermann",
+  "last_name": "Stalley",
+  "email": "hstalley2@geocities.com",
+  "gender": "Male",
+  "ip_address": "44.9.68.131"
+},
+{
+  "id": 4,
+  "first_name": "Walt",
+  "last_name": "D'Alesio",
+  "email": "wdalesio3@admin.ch",
+  "gender": "Male",
+  "ip_address": "72.123.95.96"
+},
+{
+  "id": 5,
+  "first_name": "Sheena",
+  "last_name": "O' Quirk",
+  "email": "soquirk4@friendfeed.com",
+  "gender": "Female",
+  "ip_address": "108.219.69.25"
+},
+{
+  "id": 6,
+  "first_name": "Gallard",
+  "last_name": "Wesker",
+  "email": "gwesker5@jigsy.com",
+  "gender": "Male",
+  "ip_address": "146.91.152.106"
+},
+{
+  "id": 7,
+  "first_name": "Kirsti",
+  "last_name": "Sivewright",
+  "email": "ksivewright6@patch.com",
+  "gender": "Bigender",
+  "ip_address": "220.3.200.192"
+},
+{
+  "id": 8,
+  "first_name": "Berget",
+  "last_name": "Ancliffe",
+  "email": "bancliffe7@constantcontact.com",
+  "gender": "Female",
+  "ip_address": "109.104.189.188"
+},
+{
+  "id": 9,
+  "first_name": "Benyamin",
+  "last_name": "Ketchell",
+  "email": "bketchell8@usda.gov",
+  "gender": "Male",
+  "ip_address": "145.199.127.1"
+},
+{
+  "id": 10,
+  "first_name": "Danila",
+  "last_name": "Sarjeant",
+  "email": "dsarjeant9@seattletimes.com",
+  "gender": "Agender",
+  "ip_address": "1.125.135.172"
+}]
